@@ -1,0 +1,11 @@
+基本的にPullRequest投げる用なのでmasterは滅多に更新されません。はい。
+
+## MOD
+
+[]内は実装時のバージョン。それ以前・以降でも動くかもしれない。
+
+* [1.4.7] /system/announcements.json を見て投稿欄下にお知らせを出すやつ
+https://github.com/unarist/mastodon/compare/033f970...mod/announcements
+* [1.3.3] Pawooのaccount_media_timelineと/users/hoge/media
+https://github.com/unarist/mastodon/compare/c6d1893...mod/account_media_timeline  
+1.4系では https://github.com/pixiv/mastodon/commit/@2cd316 も入れればいけるとかどうとか。
