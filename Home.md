@@ -9,3 +9,18 @@ https://github.com/unarist/mastodon/compare/033f970...mod/announcements
 * [1.3.3] Pawooのaccount_media_timelineと/users/hoge/media
 https://github.com/unarist/mastodon/compare/c6d1893...mod/account_media_timeline  
 1.4系では https://github.com/pixiv/mastodon/commit/@2cd316 も入れればいけるとかどうとか。
+
+## Tips
+
+* Redis飛んだ時のFeed再生成
+
+  `User.where("last_sign_in_at >= ?", UserTrackingConcern::REGENERATE_FEED_DAYS.days.ago).each {|u| RegenerationWorker.perform_async(u.account_id) }`
+
+* メディアの再取得（`mastodon:media:remove_remote` すればまた消えるので注意）
+
+  ```rb
+  MediaAttachment.where(file_file_name: nil, type: :unknown).each { |media|
+    media.file_remote_url = media.remote_url
+    media.save
+  }
+  ```
