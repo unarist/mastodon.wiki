@@ -22,6 +22,8 @@ https://github.com/unarist/mastodon/compare/c6d1893...mod/account_media_timeline
 
 * Redis飛んだ時のFeed再生成
 
+  [masterで `mastodon:feeds:build` というRakeタスクが追加されています](https://github.com/tootsuite/mastodon/pull/4303/files)。サスペンドしたアカウントが除外され、同期実行されること以外、下の方法とやってることは同じですね。
+  
   ```rb
   User.where("last_sign_in_at >= ?", UserTrackingConcern::REGENERATE_FEED_DAYS.days.ago).each {|u|
     RegenerationWorker.perform_async(u.account_id)
