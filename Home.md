@@ -15,7 +15,7 @@ https://github.com/unarist/mastodon/compare/c6d1893...mod/account_media_timeline
 * 翻訳チェック
 
   ```
-  $ bundle exec i18n-tasks missing -l ja
+  $ bundle exec i18n-tasks add-missing -l ja
   $ bundle exec i18n-tasks remove-unused -l ja
   $ yarn manage:translations -- ja
   ```
