@@ -12,6 +12,12 @@ https://github.com/unarist/mastodon/compare/c6d1893...mod/account_media_timeline
 
 ## Memo
 
+* Webpack Analyzer
+
+  https://mstdn.maud.io/packs/report.html or json (production build only)  
+  https://webpack.github.io/analyse/  
+  http://chrisbateman.github.io/webpack-visualizer/
+
 * 翻訳チェック
 
   ```
