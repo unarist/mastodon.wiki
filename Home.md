@@ -46,3 +46,9 @@ https://github.com/unarist/mastodon/compare/c6d1893...mod/account_media_timeline
     media.save
   }
   ```
+
+* 絵文字一覧
+
+  ```js
+  fetch('/api/v1/custom_emojis').then(x=>x.json()).then(x=>console.log(x.map(y=>`:${y.shortcode}:`).join('\u200b')))
+  ```
