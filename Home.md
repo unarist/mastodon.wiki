@@ -25,6 +25,8 @@ https://github.com/unarist/mastodon/compare/c6d1893...mod/account_media_timeline
 jq '.chunks[].modules[] | select(.name | test("axios.js$"))'
 # top-level module info by module id
 jq '.chunks[].modules[] | select(.id == 122)'
+# top-level module info by request string (i.e. import from {string})
+jq '.chunks[].modules[] | select(.reasons | any(.userRequest == "axios"))'
 # module info by module name
 jq '.chunks[] | recurse(.modules[]?) | select(.name? and (.name | test("axios.js$")))'
 # module info by module id
