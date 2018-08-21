@@ -28,7 +28,7 @@ Pawooでシェアするボタンを web+mastodon:// リンクに置き換える�
 
 ## for admins
 
-* [Mastodon - PII spoiler](https://gist.github.com/unarist/60d3cea2a4ac37f8e302209df6d170f6)
+* [Mastodon - PII spoiler](https://gist.github.com/unarist/60d3cea2a4ac37f8e302209df6d170f6)  
 ローカルアカウントのIPアドレスとメールアドレスを隠して、クリックしないと表示できないようにするやつ。気休め。
 
 
