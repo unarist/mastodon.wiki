@@ -1,3 +1,7 @@
+> [English version](UserScript-en) is also available.
+
+ここにあるWebUIをいじるスクリプトは `example.com/web/...` といったURLで起動するように書いている場合が多く、これは `example.com` を開いて `/web/...` に転送した場合には起動しません。そのような場合はページを再読み込みすることで起動できます。Tampermonkeyなど一部拡張機能ではユーザーが自分で include/match パターンを追加できるので、`https://example.com/*` といったパターンを追加してしまうのも手です。
+
 * [Mastodon - Open status/account on dropping URLs](https://gist.github.com/unarist/a5998d24c5bcb207376ab22c05f24e5c)  
   投稿やアカウントのURLをWebUIにドラッグドロップすると、それをWebUI内で開くやつ。複数鯖でMastodonを使っている人はもちろん、domain/@user/12345なURLで投稿を見てふぁぼやブーストしたい時にもサッとできて便利。
 * [Mastodon - Open post link in WebUI](https://gist.github.com/unarist/9bed2c719f42853b9588104e6fdb0a20)  
